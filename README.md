@@ -108,12 +108,6 @@ grep CONFIG_CRYPTO_USER_API_AEAD /boot/config-$(uname -r)
 gcc -o copyfail copyfail.c -lz -static -Wall -O2
 ```
 
-Для систем без `libz`:
-
-```bash
-gcc -o copyfail copyfail.c -static -Wall -O2 -DNO_ZLIB
-```
-
 ### Использование
 
 ```bash
